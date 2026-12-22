@@ -1,0 +1,27 @@
+# local config with real IPs — each user copies config.env.example -> config.env
+config.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# runtime artifacts (keep the curated data/ committed; ignore stray local runs)
+*.log
+/attacker/trials_index.jsonl
+/attacker/ground_truth.*
+/attacker/ai_decisions.jsonl
+/honeypot/adaptations.jsonl
+
+# never commit large media — host the demo on YouTube and link it in the README
+*.mp4
+*.mov
+*.mkv

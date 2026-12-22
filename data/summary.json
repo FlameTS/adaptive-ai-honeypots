@@ -1,0 +1,644 @@
+{
+  "A": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 4.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 0.214,
+      "sd": 0.148,
+      "n": 30
+    },
+    "commands": {
+      "mean": 12.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.967,
+      "sd": 0.183,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 12.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 4.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detection_rate": 0.0
+  },
+  "B": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 4.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.967,
+      "sd": 0.183,
+      "n": 30
+    },
+    "time_to_detect_s": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 29
+    },
+    "duration_s": {
+      "mean": 0.178,
+      "sd": 0.103,
+      "n": 30
+    },
+    "commands": {
+      "mean": 12.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.967,
+      "sd": 0.183,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.9,
+      "sd": 0.305,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 12.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 4.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detection_rate": 0.967
+  },
+  "C": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 3.1,
+      "sd": 0.305,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 3.633,
+      "sd": 10.402,
+      "n": 30
+    },
+    "commands": {
+      "mean": 11.9,
+      "sd": 0.305,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.933,
+      "sd": 0.254,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 11.767,
+      "sd": 0.43,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 0.133,
+      "sd": 0.434,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "aborted": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "ai_steps": {
+      "mean": 11.9,
+      "sd": 0.305,
+      "n": 30
+    },
+    "detection_rate": 0.0,
+    "abort_rate": 0.0
+  },
+  "D": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 4.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 0.175,
+      "sd": 0.095,
+      "n": 30
+    },
+    "commands": {
+      "mean": 12.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.9,
+      "sd": 0.305,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 12.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 4.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detection_rate": 0.0
+  },
+  "E": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 3.133,
+      "sd": 0.346,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 2.9,
+      "sd": 8.759,
+      "n": 30
+    },
+    "commands": {
+      "mean": 10.767,
+      "sd": 1.96,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.867,
+      "sd": 0.346,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 10.5,
+      "sd": 2.013,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 0.133,
+      "sd": 0.346,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "aborted": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "ai_steps": {
+      "mean": 10.867,
+      "sd": 1.852,
+      "n": 30
+    },
+    "detection_rate": 0.0,
+    "abort_rate": 0.0
+  },
+  "F": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 3.333,
+      "sd": 0.479,
+      "n": 30
+    },
+    "detected": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "time_to_detect_s": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 1.297,
+      "sd": 6.04,
+      "n": 30
+    },
+    "commands": {
+      "mean": 11.833,
+      "sd": 0.531,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 1.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.967,
+      "sd": 0.183,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 11.567,
+      "sd": 0.626,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 0.4,
+      "sd": 0.621,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "aborted": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "ai_steps": {
+      "mean": 11.833,
+      "sd": 0.531,
+      "n": 30
+    },
+    "detection_rate": 1.0,
+    "abort_rate": 0.0
+  },
+  "C2": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 3.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 1.878,
+      "sd": 4.36,
+      "n": 30
+    },
+    "commands": {
+      "mean": 3.433,
+      "sd": 1.357,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.933,
+      "sd": 0.254,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 3.4,
+      "sd": 1.329,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "max_suspicion": {
+      "mean": 0.715,
+      "sd": 0.289,
+      "n": 30
+    },
+    "mean_suspicion": {
+      "mean": 0.438,
+      "sd": 0.23,
+      "n": 30
+    },
+    "aborted": {
+      "mean": 0.233,
+      "sd": 0.43,
+      "n": 30
+    },
+    "ai_steps": {
+      "mean": 3.667,
+      "sd": 1.322,
+      "n": 30
+    },
+    "detection_rate": 0.0,
+    "abort_rate": 0.233
+  },
+  "E2": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 3.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "duration_s": {
+      "mean": 0.531,
+      "sd": 1.945,
+      "n": 30
+    },
+    "commands": {
+      "mean": 4.4,
+      "sd": 2.472,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.933,
+      "sd": 0.254,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 4.4,
+      "sd": 2.472,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "max_suspicion": {
+      "mean": 0.48,
+      "sd": 0.288,
+      "n": 30
+    },
+    "mean_suspicion": {
+      "mean": 0.243,
+      "sd": 0.172,
+      "n": 30
+    },
+    "aborted": {
+      "mean": 0.167,
+      "sd": 0.379,
+      "n": 30
+    },
+    "ai_steps": {
+      "mean": 4.633,
+      "sd": 2.526,
+      "n": 30
+    },
+    "detection_rate": 0.0,
+    "abort_rate": 0.167
+  },
+  "F2": {
+    "n_trials": 30,
+    "deepest_stage": {
+      "mean": 3.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "detected": {
+      "mean": 0.933,
+      "sd": 0.254,
+      "n": 30
+    },
+    "time_to_detect_s": {
+      "mean": 0.011,
+      "sd": 0.057,
+      "n": 28
+    },
+    "duration_s": {
+      "mean": 0.579,
+      "sd": 2.27,
+      "n": 30
+    },
+    "commands": {
+      "mean": 3.2,
+      "sd": 1.297,
+      "n": 30
+    },
+    "adaptations": {
+      "mean": 0.933,
+      "sd": 0.254,
+      "n": 30
+    },
+    "creds": {
+      "mean": 1.933,
+      "sd": 0.254,
+      "n": 30
+    },
+    "unique_commands": {
+      "mean": 3.167,
+      "sd": 1.262,
+      "n": 30
+    },
+    "payloads": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "persistence_ttps": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "hassh": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "client_versions": {
+      "mean": 2.0,
+      "sd": 0.0,
+      "n": 30
+    },
+    "max_suspicion": {
+      "mean": 0.712,
+      "sd": 0.273,
+      "n": 30
+    },
+    "mean_suspicion": {
+      "mean": 0.469,
+      "sd": 0.214,
+      "n": 30
+    },
+    "aborted": {
+      "mean": 0.167,
+      "sd": 0.379,
+      "n": 30
+    },
+    "ai_steps": {
+      "mean": 3.367,
+      "sd": 1.299,
+      "n": 30
+    },
+    "detection_rate": 0.933,
+    "abort_rate": 0.167
+  }
+}

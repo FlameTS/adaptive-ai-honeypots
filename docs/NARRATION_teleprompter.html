@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Narration — read & run from here</title>
+<style>
+  :root { --fs: 23px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0E1C3A; color: #EAF0FB; font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.5; }
+  .bar { position: sticky; top: 0; background: #0A1530; border-bottom: 1px solid #22345c; padding: 10px 18px; display: flex; align-items: center; gap: 14px; z-index: 10; }
+  .bar h1 { font-size: 15px; margin: 0; color: #5FC9B9; font-weight: 700; letter-spacing: .5px; }
+  .bar .sp { flex: 1; }
+  .bar button { background: #1b2c52; color: #EAF0FB; border: 1px solid #33467a; border-radius: 7px; padding: 6px 12px; font-size: 14px; cursor: pointer; }
+  .bar button:hover { background: #26407a; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 22px 20px 120px; }
+  .intro { background: #13203f; border: 1px solid #22345c; border-radius: 10px; padding: 14px 18px; margin: 18px 0 26px; color: #AEBEDC; font-size: 15px; }
+  .intro b { color: #5FC9B9; }
+  .intro .ips { color: #EAF0FB; font-family: "SF Mono", Consolas, monospace; font-size: 14px; }
+  .beat { border-top: 1px solid #22345c; padding: 26px 0 8px; }
+  .bh { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .num { display: inline-flex; width: 34px; height: 34px; background: #1C8E80; color: #fff; border-radius: 50%; align-items: center; justify-content: center; font-weight: 700; font-size: 16px; }
+  .bt { font-size: 17px; font-weight: 700; color: #fff; }
+  .chip { font-size: 11px; font-weight: 700; letter-spacing: .6px; padding: 3px 9px; border-radius: 20px; }
+  .parrot { background: #163a33; color: #6fdcc8; } .kali { background: #3a1f17; color: #f0a98f; }
+  .run { margin: 8px 0 14px; }
+  .runlabel { font-size: 12px; font-weight: 700; letter-spacing: .5px; margin-bottom: 3px; }
+  .runlabel.p { color: #6fdcc8; } .runlabel.k { color: #f0a98f; }
+  .cmd { font-family: "SF Mono", Consolas, monospace; font-size: 15px; background: #0A1530; border: 1px solid #22345c; border-left: 3px solid #1C8E80; border-radius: 0 7px 7px 0; padding: 9px 13px; color: #CFE3FF; white-space: pre-wrap; }
+  .cmd.k { border-left-color: #D85F42; }
+  .say { font-size: var(--fs); color: #fff; font-weight: 500; padding: 4px 0 2px 16px; border-left: 4px solid #E0922F; margin-top: 10px; }
+  .say.small { font-size: calc(var(--fs) - 4px); color: #EAF0FB; font-weight: 400; }
+  .end { text-align: center; color: #5FC9B9; font-size: 16px; margin-top: 40px; }
+</style></head>
+<body>
+<div class="bar">
+  <h1>DEMO · read orange aloud · green = Parrot · red = Kali</h1>
+  <div class="sp"></div>
+  <button onclick="fs(-2)">A−</button><button onclick="fs(2)">A+</button>
+</div>
+<div class="wrap">
+
+  <div class="intro"><b>Before you record:</b> lab is set up, Ollama running, preflight passed. Put the Parrot &amp; Kali windows side by side and start the recorder.<br><br>
+  <b>Two standing rules so the commands below stay short:</b><br>
+  • In <b>every</b> terminal, first run: <span class="ips">cd ~/demoCapstone</span><br>
+  • My IPs — Parrot (honeypot) = <span class="ips">172.20.10.5</span>, Kali = <span class="ips">172.20.10.2</span>. If yours differ, swap them in.<br><br>
+  Read the <b style="color:#E0922F">orange</b> lines aloud (or as captions). Type the command lines: <b style="color:#6fdcc8">green = on Parrot</b>, <b style="color:#f0a98f">red = on Kali</b>.</div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">1</span><span class="bt">The lab is live</span><span class="chip parrot">PARROT</span></div>
+    <div class="run"><div class="runlabel p">PARROT · terminal 1</div><div class="cmd">sudo docker ps --filter name=cowrie</div></div>
+    <div class="run"><div class="runlabel p">PARROT · terminal 2 (leave running)</div><div class="cmd">tail -f ~/cowrie-logs/cowrie.json</div></div>
+    <div class="say">"Here is the honeypot — Cowrie, running in a container, listening on SSH port 2222. Its event log streams live, so watch it fill as we attack."</div>
+  </div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">2</span><span class="bt">Static honeypot captures everything</span><span class="chip parrot">PARROT</span><span class="chip kali">KALI</span></div>
+    <div class="run"><div class="runlabel p">PARROT</div><div class="cmd">./set_honeypot.sh static</div></div>
+    <div class="run"><div class="runlabel k">KALI</div><div class="cmd k">./run_demo.sh b</div></div>
+    <div class="say">"First the baseline — a plain static honeypot against a scripted attacker. It scans, brute-forces the login, runs commands, and tries to plant a backdoor. Watch the log: every move it makes is being recorded."</div>
+    <div class="say small">"It reached persistence — but every credential, command, and payload it used is now in the honeypot's log. The defender learned everything; the attacker gained nothing real."</div>
+  </div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">3</span><span class="bt">Detection — the adaptive controller</span><span class="chip parrot">PARROT</span><span class="chip kali">KALI</span></div>
+    <div class="run"><div class="runlabel p">PARROT · terminal 3 (leave running)</div><div class="cmd">python3 controller.py</div></div>
+    <div class="run"><div class="runlabel k">KALI</div><div class="cmd k">./run_demo.sh b</div></div>
+    <div class="say">"A static honeypot records, but it doesn't raise an alarm. The controller adds that — after three login attempts from one source it flags the attacker as hostile, in real time."</div>
+    <div class="say small">"There — detected and flagged in under a second. In our full run, the controller caught the attacker in 93 to 100 percent of trials, across every attacker type."</div>
+  </div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">4</span><span class="bt">The AI attacker thinks for itself</span><span class="chip kali">KALI</span></div>
+    <div class="run"><div class="runlabel k">KALI</div><div class="cmd k">source config.env && python3 attack_ai.py C</div></div>
+    <div class="say">"Now the attacker is AI-driven. After login there's no script — a local language model reads each response and picks the next command itself, with a one-line reason each step. Same five phases, but the model is driving."</div>
+  </div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">5</span><span class="bt">The LLM honeypot — believability (the headline)</span><span class="chip parrot">PARROT</span><span class="chip kali">KALI</span></div>
+    <div class="run"><div class="runlabel p">PARROT</div><div class="cmd">./set_honeypot.sh llm</div></div>
+    <div class="say">"Now switch the honeypot to its AI mode — a local model generates the shell replies."</div>
+    <div class="run"><div class="runlabel k">KALI · log in by hand, then type each command</div><div class="cmd k">ssh -p 2222 root@172.20.10.5
+# password: type anything, press enter, then:
+uname -a
+cat /etc/passwd
+ps aux
+exit</div></div>
+    <div class="say">"Let me log in and try some commands. It invents a coherent, consistent system — a believable kernel, a fake password file, a plausible process table — output the static honeypot could never produce."</div>
+    <div class="run"><div class="runlabel k">KALI · the real test (cell E2)</div><div class="cmd k">./run_demo.sh</div></div>
+    <div class="say">"And now the deception-aware attacker — it scores how likely the target is a trap at every step. Against the plain shell its suspicion sat around 0.72. Against this LLM honeypot it drops to about 0.48 — a statistically significant fall. Only the generative backend moves it. That is our headline result."</div>
+  </div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">6</span><span class="bt">The payoff — intelligence captured</span><span class="chip parrot">PARROT</span></div>
+    <div class="run"><div class="runlabel p">PARROT</div><div class="cmd">python3 score.py E2</div></div>
+    <div class="say">"Even though the attacker withdrew early, we still captured its credentials, its commands, its payloads, and its client fingerprints. The honeypot wins the information trade either way."</div>
+  </div>
+
+  <div class="beat">
+    <div class="bh"><span class="num">7</span><span class="bt">Wrap</span><span class="chip" style="background:#1b2c52;color:#9fb3d9">SPEAK ONLY</span></div>
+    <div class="say">"So — two separate levers. The controller gives us detection: it flags the attacker, but doesn't make the decoy more convincing. The language model gives us believability: it lowers a smart attacker's suspicion, but adds no detection. A complete defence needs both. And we're honest about the limit — the deception-aware attacker still backed out before full compromise every time, citing tells of our small model, so a larger model is the clear next step. Thank you."</div>
+  </div>
+
+  <div class="end">— end of demo · ~8–10 min —</div>
+</div>
+<script>
+  function fs(d){ const r=document.documentElement; const v=parseInt(getComputedStyle(r).getPropertyValue('--fs')); r.style.setProperty('--fs', Math.max(15, Math.min(40, v+d))+'px'); }
+</script>
+</body></html>

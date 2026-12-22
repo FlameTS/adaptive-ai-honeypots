@@ -1,0 +1,11 @@
+[honeypot]
+backend = llm
+
+[llm]
+api_key = ollama
+model = llama3.2:3b
+host = http://__OLLAMA_IP__:__OLLAMA_PORT__
+path = /v1/chat/completions
+max_tokens = 512
+temperature = 0.4
+rate_limit_enabled = false
