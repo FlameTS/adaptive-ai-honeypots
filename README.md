@@ -101,7 +101,7 @@ three figures. See **[docs/DEMO_RUNBOOK.md](docs/DEMO_RUNBOOK.md)** for a guided
 
 ## Demo
 
-🎥 **[Watch the demo video](REPLACE_WITH_YOUTUBE_LINK)** — the honeypot capturing an attack, the
+🎥 **[Watch the demo video](https://youtu.be/m0kzwP2fBRI)** — the honeypot capturing an attack, the
 controller detecting it, and the LLM honeypot fooling the deception-aware attacker.
 
 ## Tech
